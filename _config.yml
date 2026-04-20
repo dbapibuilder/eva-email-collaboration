@@ -1,0 +1,24 @@
+title: EVA Email Collaboration
+description: >-
+  Email as AI UI — A minimal collaboration protocol for humans and agents
+  to work together asynchronously through real-world email.
+theme: jekyll-theme-cayman
+
+url: "https://dbapibuilder.github.io"
+baseurl: "/eva-email-collabration"
+
+show_downloads: true
+
+author:
+  name: Martin
+
+header_pages:
+  - docs/how-it-works.md
+  - docs/philosophy.md
+
+plugins:
+  - jekyll-relative-links
+
+relative_links:
+  enabled: true
+  collections: true
