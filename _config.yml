@@ -5,7 +5,7 @@ description: >-
 theme: jekyll-theme-cayman
 
 url: "https://dbapibuilder.github.io"
-baseurl: "/eva-email-collabration"
+baseurl: "/eva-email-collaboration"
 
 show_downloads: true
 
